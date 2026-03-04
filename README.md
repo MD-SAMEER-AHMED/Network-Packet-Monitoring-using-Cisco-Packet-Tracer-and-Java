@@ -119,7 +119,4 @@ These concepts are also used in tools such as Wireshark.
 
 ---
 
-## Author
 
-MD SAMEER AHMED
-B.Tech Electronics and Communication Engineering
